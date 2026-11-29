@@ -10,7 +10,7 @@
 
 Software engineering student at FH JOANNEUM and **working student (Werkstudent)**, where I build and maintain CI/CD pipelines. I write Spring Boot and NestJS APIs with stateless JWT auth and the Next.js apps on top, package everything with **Docker** and ship it through GitHub Actions. Linux is my daily driver. Right now I'm writing my bachelor thesis and **learning Kubernetes**.
 
-**36 LeetCode problems solved in Java** · [see them all](https://dsa-exercises-website.vercel.app)
+**36 LeetCode issues solved in Java** · [see them all](https://dsa-exercises-website.vercel.app)
 
 <br/>
 
